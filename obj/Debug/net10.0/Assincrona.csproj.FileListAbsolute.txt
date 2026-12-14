@@ -1,0 +1,14 @@
+/home/caua/Área de trabalho/C#/Assincrona/bin/Debug/net10.0/Assincrona
+/home/caua/Área de trabalho/C#/Assincrona/bin/Debug/net10.0/Assincrona.deps.json
+/home/caua/Área de trabalho/C#/Assincrona/bin/Debug/net10.0/Assincrona.runtimeconfig.json
+/home/caua/Área de trabalho/C#/Assincrona/bin/Debug/net10.0/Assincrona.dll
+/home/caua/Área de trabalho/C#/Assincrona/bin/Debug/net10.0/Assincrona.pdb
+/home/caua/Área de trabalho/C#/Assincrona/obj/Debug/net10.0/Assincrona.GeneratedMSBuildEditorConfig.editorconfig
+/home/caua/Área de trabalho/C#/Assincrona/obj/Debug/net10.0/Assincrona.AssemblyInfoInputs.cache
+/home/caua/Área de trabalho/C#/Assincrona/obj/Debug/net10.0/Assincrona.AssemblyInfo.cs
+/home/caua/Área de trabalho/C#/Assincrona/obj/Debug/net10.0/Assincrona.csproj.CoreCompileInputs.cache
+/home/caua/Área de trabalho/C#/Assincrona/obj/Debug/net10.0/Assincrona.dll
+/home/caua/Área de trabalho/C#/Assincrona/obj/Debug/net10.0/refint/Assincrona.dll
+/home/caua/Área de trabalho/C#/Assincrona/obj/Debug/net10.0/Assincrona.pdb
+/home/caua/Área de trabalho/C#/Assincrona/obj/Debug/net10.0/Assincrona.genruntimeconfig.cache
+/home/caua/Área de trabalho/C#/Assincrona/obj/Debug/net10.0/ref/Assincrona.dll
